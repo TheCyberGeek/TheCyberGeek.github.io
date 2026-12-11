@@ -83,7 +83,7 @@ def build(root=ROOT,base='',preview=False):
     urls={p['title']:base+p['url'] for p in posts}
     source=re.sub(r'data-article="([^"]+)" href="[^"]+"',lambda m:'data-article="'+m[1]+'" href="'+urls.get(m[1],link('archive/'))+'"',source)
     # The root stays directly viewable; the production build has the same interface.
-    home=source.replace('</head>',f'<link rel="canonical" href="{DOMAIN}{link("")}"><meta property="og:title" content="TheCyberGeek | Welcome to the lab"><meta property="og:type" content="website"><meta property="og:image" content="{DOMAIN}{link("assets/lab-room-grey-beard.png")}"></head>')
+    home=source.replace('</head>',f'<link rel="canonical" href="{DOMAIN}{link("")}"><meta property="og:title" content="TheCyberGeek | Welcome to the lab"><meta property="og:type" content="website"><meta property="og:image" content="{DOMAIN}{link("assets/lab-room-og.jpg")}"></head>')
     write('index.html',home)
     public=[{k:p[k] for k in ['title','date','category','tags','url']} for p in posts]
     for p in public:p['url']=base+p['url']

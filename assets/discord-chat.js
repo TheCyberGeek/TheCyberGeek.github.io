@@ -6,7 +6,7 @@
     if(!ctx)return ()=>{};
     ctx.imageSmoothingEnabled=false;
     const timeline=root.TCGChatTimeline;
-    const texture=new Image();texture.src='assets/screen-discord.png';
+    const texture=new Image();texture.src='assets/screen-discord.webp';
     let ready=false,lastKey='',lastTime=0,lastReduced=false;
     texture.decode().then(()=>{ready=true;lastKey='';draw(lastTime,lastReduced);}).catch(()=>{});
     function box(x,y,w,h,color){ctx.fillStyle=color;ctx.fillRect(x,y,w,h);}

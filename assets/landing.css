@@ -63,7 +63,7 @@ body.landing{height:100vh;height:100dvh;min-height:0;overflow:hidden;background:
 
 }
 
-/* Animated areas only. All static details are painted into lab-room-grey-beard.png. */
+/* Animated areas only. All static details are painted into lab-room-grey-beard.webp. */
 #avatar-motion{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;image-rendering:pixelated;transition:filter 1s}
 
 .discord-animation{position:absolute;inset:0;pointer-events:none;transition:filter 1s}

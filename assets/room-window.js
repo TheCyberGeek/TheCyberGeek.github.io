@@ -4,7 +4,7 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.TCGRoomWindow = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function() {
-  // Glass and foreground silhouettes traced against lab-room-grey-beard.png.
+  // Glass and foreground silhouettes traced against lab-room-grey-beard.webp.
   // Coordinates use the artwork's 1672 x 941 plane, with a small inset from
   // the painted frame and a margin around leaves to prevent bright edge bleed.
   const panes = [
